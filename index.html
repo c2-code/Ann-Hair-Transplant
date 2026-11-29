@@ -197,6 +197,9 @@ td:first-child{color:var(--fg);font-weight:500}
 .person .ph{aspect-ratio:4/5;min-height:0}
 .person{display:flex;flex-direction:column;gap:12px}
 .clinic-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:850px}.clinic-media figure{margin:0}.clinic-media video{display:block;width:100%;max-height:560px;background:#151926;border-radius:16px}.clinic-media figcaption{margin-top:10px;color:var(--muted);font-size:14px}.clinic-collage{display:block;width:100%;max-width:850px;height:auto;border-radius:16px}@media(max-width:600px){.clinic-media{grid-template-columns:1fr}}
+.exchange-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(28px,5vw,70px);align-items:center}
+.exchange-layout figure{margin:0}.exchange-layout img{display:block;width:100%;height:auto;border-radius:18px}.exchange-layout figcaption{color:var(--muted);font-size:14px;margin-top:10px}
+@media(max-width:760px){.exchange-layout{grid-template-columns:1fr}.exchange-layout figure{max-width:380px}}
 .home-team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,72px)}
 .home-team img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 @media(max-width:760px){.home-team{grid-template-columns:1fr}}
@@ -565,12 +568,13 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
     </div>
     <p class="muted">41-77 Kissena Blvd, Flushing, NY 11355</p>
   </div></section>
-  <section style="padding-top:0"><div class="wrap">
+  <section style="padding-top:0"><div class="wrap exchange-layout">
     <div class="stack">
       <span class="eyebrow">Professional exchange</span>
       <h2>Building connections across cities</h2>
       <p class="muted">Dr. Monk, a physician at HQ Urgent Care, traveled to China to learn how to perform hair transplants. During his visit, he met the medical team in Zhengzhou and began building the relationship between our teams.</p>
     </div>
+    <figure><img src="assets/dr-monk-china-team.jpg" alt="Dr. Monk, left, with a doctor from the ANN medical team in China" loading="lazy"><figcaption>Dr. Monk with a member of the medical team in China.</figcaption></figure>
   </div></section>
 </div>
 
