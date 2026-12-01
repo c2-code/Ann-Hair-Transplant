@@ -197,6 +197,21 @@ td:first-child{color:var(--fg);font-weight:500}
 .faq-group{display:flex;flex-direction:column;gap:18px}
 .faq-group + .faq-group{margin-top:56px}
 
+/* Medical team page */
+.team-intro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.team-city{padding:clamp(24px,3vw,36px);background:var(--surface);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;gap:14px}
+.team-city h2{font-size:clamp(29px,3vw,40px)}.team-city .tag{align-self:flex-start}
+.team-city p{max-width:56ch}.team-city .address{color:var(--gold);font-size:14px}
+.team-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,360px);align-items:center;gap:clamp(32px,6vw,80px)}
+.team-story figure{margin:0;width:100%;max-width:360px;justify-self:end}.team-story img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}
+.team-story figcaption,.team-gallery figcaption{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.5}
+.team-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:800px}.team-gallery figure{margin:0;min-width:0}
+.team-gallery .gallery-media{display:block;width:100%;height:auto;max-height:480px;aspect-ratio:9/16;object-fit:contain;background:var(--surface);border-radius:16px;border:1px solid var(--line)}
+.team-gallery .gallery-wide{grid-column:1/-1}.team-gallery .gallery-wide img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.team-gallery .gallery-still img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--surface);border-radius:16px;border:1px solid var(--line)}
+.team-leadership{display:flex;align-items:center;gap:20px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:18px;max-width:560px}.team-leadership img{width:110px;height:110px;object-fit:cover;border-radius:12px;flex:none}.team-leadership h3{font-size:26px}.team-leadership p{margin-top:6px}
+@media(max-width:700px){.team-intro,.team-story{grid-template-columns:1fr}.team-story figure{justify-self:start;max-width:340px}.team-gallery{gap:12px}.team-leadership img{width:86px;height:86px}}
+
 /* team */
 .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
 .person .ph{aspect-ratio:4/5;min-height:0}
@@ -545,46 +560,30 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
   <div class="page-head"><div class="wrap stack">
     <span class="crumb">Our Medical Teams</span>
     <h1>Two cities. <em>One plan.</em></h1>
-    <p class="lead">Know exactly who is responsible for each part of your care, in New York and in Zhengzhou.</p>
+    <p class="lead">Know who supports your care in New York and in Zhengzhou.</p>
   </div></div>
-  <section><div class="wrap stack" style="gap:32px">
-    <div class="stack" style="gap:12px">
-      <span class="tag">Zhengzhou, China</span>
-      <h2>Princess Ann surgical team</h2>
-      <p class="muted">Performs hair and eyebrow transplant surgery, surgical consultations and medical care. Collects surgical fees. Arranges hotel, airport pickup and local transport.</p>
-    </div>
-    <figure class="clinic-signage"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" width="1160" height="350" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure>
-    <div class="person team-profile">
-      <img src="assets/china-leadership.jpg" alt="Member of the China leadership team" loading="lazy" width="250" height="250">
-      <h3>China leadership</h3>
-      <span class="muted">Owner and operations leadership in China</span>
+  <section><div class="wrap stack" style="gap:28px">
+    <div class="stack" style="gap:10px"><span class="eyebrow">Your care, across two cities</span><h2>Meet the teams</h2></div>
+    <div class="team-intro">
+      <article class="team-city"><span class="tag">Flushing, Queens</span><h2>HQ Med Spa &amp; HQ Urgent Care</h2><p class="muted">American board-certified physicians associated with HQ Med Spa and HQ Urgent Care will also help with consultations. HQ Med Spa offers scalp evaluations and optional pre- and post-transplant services such as PRP and Alma TED where medically appropriate. Optional services are billed separately. No surgery is performed in New York under this program.</p><p class="address">41-77 Kissena Blvd, Flushing, NY 11355</p></article>
+      <article class="team-city"><span class="tag">Zhengzhou, China</span><h2>Princess Ann surgical team</h2><p class="muted">Performs hair and eyebrow transplant surgery, surgical consultations and medical care. Collects surgical fees. Arranges hotel, airport pickup and local transport.</p></article>
     </div>
   </div></section>
-  <section style="padding-top:0"><div class="wrap exchange-layout">
-    <div class="stack">
-      <span class="eyebrow">Professional exchange</span>
-      <h2>Building connections across cities</h2>
-      <p class="muted">Dr. Monk, a physician at HQ Urgent Care, traveled to China to learn how to perform hair transplants. During his visit, he met the medical team in Zhengzhou and began building the relationship between our teams.</p>
-    </div>
+  <section style="padding-top:0"><div class="wrap team-story">
+    <div class="stack"><span class="eyebrow">Professional exchange</span><h2>Building connections across cities</h2><p class="muted">Dr. Monk, a physician at HQ Urgent Care, traveled to China to learn how to perform hair transplants. During his visit, he met the medical team in Zhengzhou and began building the relationship between our teams.</p></div>
     <figure><img src="assets/dr-monk-china-team.jpg" alt="Dr. Monk, left, with a doctor from the ANN medical team in China" loading="lazy"><figcaption>Dr. Monk with a member of the medical team in China.</figcaption></figure>
   </div></section>
-  <section style="padding-top:0"><div class="wrap stack" style="gap:24px">
-    <div class="stack" style="gap:12px"><span class="eyebrow">Inside ANN in China</span><h2>Meet the team and see the process</h2><p class="muted">A look at the team and a hairline consultation at ANN Hair Transplant.</p></div>
-    <div class="clinic-media">
-      <figure><video controls playsinline preload="none" poster="assets/ann-team-poster.jpg"><source src="assets/ann-team-visit.m4v" type="video/mp4">Your browser does not support video playback.</video><figcaption>At ANN Hair Transplant in China</figcaption></figure>
-      <figure><video controls playsinline preload="none" poster="assets/ann-hairline-poster.jpg"><source src="assets/ann-hairline-consult.m4v" type="video/mp4">Your browser does not support video playback.</video><figcaption>A look at hairline planning</figcaption></figure>
+  <section style="padding-top:0"><div class="wrap stack" style="gap:28px">
+    <div class="stack" style="gap:12px"><span class="eyebrow">Inside ANN in China</span><h2>A closer look</h2><p class="muted">See the clinic, the people behind the care, and a hairline consultation.</p></div>
+    <div class="team-gallery">
+      <figure class="gallery-wide"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" width="1160" height="350" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure>
+      <figure><video class="gallery-media" controls playsinline preload="none" poster="assets/ann-team-poster.jpg"><source src="assets/ann-team-visit.m4v" type="video/mp4">Your browser does not support video playback.</video><figcaption>At ANN Hair Transplant in China</figcaption></figure>
+      <figure><video class="gallery-media" controls playsinline preload="none" poster="assets/ann-hairline-poster.jpg"><source src="assets/ann-hairline-consult.m4v" type="video/mp4">Your browser does not support video playback.</video><figcaption>A look at hairline planning</figcaption></figure>
+      <figure class="gallery-still"><img src="assets/ann-team-meeting.jpg" alt="ANN team meeting at the clinic in China" loading="lazy"><figcaption>At the ANN clinic</figcaption></figure>
+      <figure class="gallery-still"><img src="assets/ann-team-collage.jpg" alt="A collage of the ANN clinic and team consulting in China" loading="lazy"><figcaption>Scenes from the clinic</figcaption></figure>
     </div>
-    <img class="clinic-collage" src="assets/ann-team-collage.jpg" alt="A collage of the ANN Hair Transplant clinic and team meeting and consulting in China" loading="lazy" width="1200" height="1200">
+    <div class="team-leadership"><img src="assets/china-leadership.jpg" alt="Member of the China leadership team" loading="lazy"><div><h3>China leadership</h3><p class="muted">Owner and operations leadership in China</p></div></div>
   </div></section>
-  <section style="padding-top:0"><div class="wrap stack" style="gap:32px">
-    <div class="stack" style="gap:12px">
-      <span class="tag">Flushing, Queens</span>
-      <h2>HQ Med Spa &amp; HQ Urgent Care</h2>
-      <p class="muted">American board-certified physicians associated with HQ Med Spa and HQ Urgent Care will also help with consultations. HQ Med Spa offers scalp evaluations and optional pre- and post-transplant services such as PRP and Alma TED where medically appropriate. Optional services are billed separately. No surgery is performed in New York under this program.</p>
-    </div>
-    <p class="muted">41-77 Kissena Blvd, Flushing, NY 11355</p>
-  </div></section>
-
 </div>
 
 <!-- ============ PROCESS ============ -->
