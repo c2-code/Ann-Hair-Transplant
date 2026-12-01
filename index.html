@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow"><!-- remove at launch -->
 <title>Ann Hair Transplant</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#07080b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ann Hair Transplant">
+<meta property="og:description" content="Consult in New York. Learn about hair and eyebrow transplantation in Zhengzhou, China.">
+<meta property="og:image" content="https://ann-hair-transplant.vercel.app/assets/dr-monk-china-team.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Consult in New York. Surgery with a licensed team in Zhengzhou, China. Follow-up back home. 2,000 grafts from $3,000.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,6 +41,8 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.skip-link{position:fixed;top:8px;left:8px;z-index:100;background:var(--gold);color:var(--on-gold);padding:10px 16px;border-radius:8px;transform:translateY(-160%)}
+.skip-link:focus{transform:translateY(0)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
 a{color:inherit}
 h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.01em}
@@ -294,6 +303,7 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Ann Hair Transplant home">
@@ -324,7 +334,7 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
   </div>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 
 <!-- ============ HOME ============ -->
 <div data-view="home">
@@ -757,7 +767,7 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
         <a class="phone" href="tel:+17186900779" style="font-size:28px">718-690-0779</a>
         <a class="btn btn-gold" href="#contact" style="align-self:flex-start">Free consultation</a>
       </div>
-      <div><h4>Services</h4><ul><li><a href="#hair-transplant">Hair Transplant</a></li><li><a href="#eyebrow-transplant">Eyebrow Transplant</a></li><li><a href="#package">Package</a></li><li></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#hair-transplant">Hair Transplant</a></li><li><a href="#eyebrow-transplant">Eyebrow Transplant</a></li><li><a href="#package">Package</a></li></ul></div>
       <div><h4>About</h4><ul><li><a href="#process">Our Process</a></li><li><a href="#medical-team">Medical Team</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
     </div>
     <div class="disclose">
@@ -780,12 +790,15 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
   function show(){
     var id = location.hash.slice(1) || 'home';
+    if(id === 'main-content') return;
     if(!document.querySelector('[data-view="'+id+'"]')) id = 'home';
     views.forEach(function(v){
       var on = v.dataset.view === id;
       v.hidden = !on;
       if(on){ v.classList.remove('fade'); void v.offsetWidth; v.classList.add('fade'); }
     });
+    var titles = {'hair-transplant':'Hair Transplant','eyebrow-transplant':'Eyebrow Transplant','medical-team':'Medical Team','process':'Our Process','package':'Hair Transplant Package','faq':'Frequently Asked Questions','contact':'Contact','disclosures':'Medical Disclosures','privacy':'Privacy Policy','terms':'Terms of Use'};
+    document.title = titles[id] ? titles[id] + ' | Ann Hair Transplant' : 'Ann Hair Transplant';
     document.querySelectorAll('.links a').forEach(function(a){
       if(a.getAttribute('href') === '#'+id) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
