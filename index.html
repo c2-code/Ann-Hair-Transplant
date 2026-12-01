@@ -179,6 +179,11 @@ td:first-child{color:var(--fg);font-weight:500}
 /* page head */
 .page-head{position:relative;padding-block:clamp(72px,10vw,130px) clamp(40px,6vw,64px);border-bottom:1px solid var(--line);background:radial-gradient(80% 120% at 85% 0%,rgba(18,26,46,.9),transparent 70%)}
 .page-head .stack{gap:18px}
+.page-head-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,340px);align-items:center;gap:clamp(30px,5vw,64px)}
+.page-head-photo{margin:0;width:100%;max-width:340px;justify-self:end}.page-head-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);border-radius:18px}.page-head-photo figcaption{color:var(--muted);font-size:14px;line-height:1.4;margin-top:9px}
+.page-head-photo.signage img{aspect-ratio:3/1;object-fit:contain;background:#12141a}.page-head-photo.portrait img{object-position:center 35%}
+@media(max-width:760px){.page-head-layout{grid-template-columns:1fr}.page-head-photo{justify-self:start;max-width:390px}.page-head-photo img{aspect-ratio:16/9}.page-head-photo.signage img{aspect-ratio:3/1}}
+
 .crumb{font-size:13px;color:var(--muted)}
 
 /* faq */
@@ -461,11 +466,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ HAIR ============ -->
 <div data-view="hair-transplant" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">Services / Hair Transplant</span>
     <h1>Hair <em>Transplant</em></h1>
     <p class="lead">Moving your own healthy follicles to the areas where hair has thinned, planned around your hairline, donor supply and long-term pattern.</p>
-  </div></div>
+  </div><figure class="page-head-photo portrait"><img src="assets/ann-hairline-poster.jpg" alt="Hairline planning at ANN Hair Transplant in China" loading="lazy"><figcaption>Hairline planning at ANN in China</figcaption></figure></div></div>
   <section><div class="wrap">
     <div class="stack">
       <span class="eyebrow">The procedure</span>
@@ -510,11 +515,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ EYEBROW ============ -->
 <div data-view="eyebrow-transplant" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">Services / Eyebrow Transplant</span>
     <h1>Eyebrow <em>Transplant</em></h1>
     <p class="lead">Rebuilding sparse, thin or uneven brows with your own hair, placed one follicle at a time to follow natural direction.</p>
-  </div></div>
+  </div><figure class="page-head-photo "><img src="assets/ann-team-meeting.jpg" alt="ANN team meeting at the clinic in China" loading="lazy"><figcaption>The ANN team in China</figcaption></figure></div></div>
   <section><div class="wrap">
     <div class="stack">
       <span class="eyebrow">The procedure</span>
@@ -584,11 +589,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ PROCESS ============ -->
 <div data-view="process" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">Our Process</span>
     <h1>New York <em>→</em> China <em>→</em> New York</h1>
     <p class="lead">Every step, who handles it, and what you need to do.</p>
-  </div></div>
+  </div><figure class="page-head-photo portrait"><img src="assets/travel-pexels.jpg" alt="View from an airplane window" loading="lazy"><figcaption>The journey from New York to China</figcaption></figure></div></div>
   <section><div class="wrap stack" style="gap:0">
     <div class="steps" style="margin-top:0">
       <div class="step"><span class="n">1</span><span class="where">By phone</span><h3>Request a consultation</h3><p class="muted">Call our team to ask questions and arrange your consultation.</p></div>
@@ -603,11 +608,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ PACKAGE ============ -->
 <div data-view="package" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">Hair Transplant Package</span>
     <h1>One price. <em>Clearly</em> listed.</h1>
     <p class="lead">What's included, what isn't, and what's billed separately.</p>
-  </div></div>
+  </div><figure class="page-head-photo signage"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure></div></div>
   <section><div class="wrap stack" style="gap:48px">
     <div class="pkg">
       <div class="price-side">
@@ -654,11 +659,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ FAQ ============ -->
 <div data-view="faq" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">FAQ</span>
     <h1>Questions, <em>answered</em></h1>
     <p class="lead">Can't find yours? Call <a href="tel:+17186900779" style="color:var(--gold)">718-690-0779</a> or request a consultation.</p>
-  </div></div>
+  </div><figure class="page-head-photo "><img src="assets/ann-team-meeting.jpg" alt="ANN team meeting at the clinic in China" loading="lazy"><figcaption>The ANN team in China</figcaption></figure></div></div>
   <section><div class="wrap" style="max-width:860px">
     <div class="faq-group">
       <span class="eyebrow">Pricing</span>
@@ -697,11 +702,11 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ CONTACT ============ -->
 <div data-view="contact" hidden>
-  <div class="page-head"><div class="wrap stack">
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack">
     <span class="crumb">Contact</span>
     <h1>Request a <em>free</em> consultation</h1>
     <p class="lead">Call us with your questions and arrange your consultation.</p>
-  </div></div>
+  </div><figure class="page-head-photo portrait"><img src="assets/dr-monk-china-team.jpg" alt="Dr. Monk, left, with a doctor from the ANN team in China" loading="lazy"><figcaption>Dr. Monk with the ANN team in China</figcaption></figure></div></div>
   <section><div class="wrap split" style="align-items:start">
     <div class="stack" style="gap:28px">
       <div class="stack" style="gap:8px"><span class="eyebrow">Call</span><a class="phone" href="tel:+17186900779">718-690-0779</a></div>
@@ -720,7 +725,7 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
 
 <!-- ============ LEGAL ============ -->
 <div data-view="disclosures" hidden>
-  <div class="page-head"><div class="wrap stack"><span class="crumb">Legal</span><h1>Medical <em>Disclosures</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal and medical review</span></div></div>
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack"><span class="crumb">Legal</span><h1>Medical <em>Disclosures</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal and medical review</span></div><figure class="page-head-photo signage"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure></div></div>
   <section><div class="wrap legal">
     <div class="stack"><h3>Who provides your care</h3><p class="muted">Hair and eyebrow transplant surgery, surgical consultations and related medical care are provided by Princess Ann Hair Transplant in Zhengzhou, China, which also collects surgical fees. Optional consultations and pre- and post-transplant services in New York are provided by HQ Med Spa in Flushing, NY, and billed separately. HQ Institute provides marketing and website services only and does not provide medical care or collect surgical fees.</p></div>
     <div class="stack"><h3>No surgery in New York</h3><p class="muted">No surgical procedures are performed in New York under this program.</p></div>
@@ -730,14 +735,14 @@ footer{border-top:1px solid var(--line);padding-block:64px 120px;background:#050
   </div></section>
 </div>
 <div data-view="privacy" hidden>
-  <div class="page-head"><div class="wrap stack"><span class="crumb">Legal</span><h1>Privacy <em>Policy</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal review</span></div></div>
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack"><span class="crumb">Legal</span><h1>Privacy <em>Policy</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal review</span></div><figure class="page-head-photo signage"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure></div></div>
   <section><div class="wrap legal">
     <div class="stack"><h3>What we collect</h3><p class="muted">Please contact our team for information about how your information is handled.</p></div>
     <div class="stack"><h3>How we use it</h3><p class="muted">To respond to your inquiry and schedule consultations. Contact our team for further information about privacy practices.</p></div>
   </div></section>
 </div>
 <div data-view="terms" hidden>
-  <div class="page-head"><div class="wrap stack"><span class="crumb">Legal</span><h1>Terms of <em>Use</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal review</span></div></div>
+  <div class="page-head has-photo"><div class="wrap page-head-layout"><div class="stack"><span class="crumb">Legal</span><h1>Terms of <em>Use</em></h1><span class="draft" style="align-self:flex-start">Draft · pending legal review</span></div><figure class="page-head-photo signage"><img src="assets/ann-clinic-signage.jpg" alt="ANN Hair Transplant signage in Chinese" loading="lazy"><figcaption>ANN Hair Transplant in China</figcaption></figure></div></div>
   <section><div class="wrap legal">
     <div class="stack"><h3>Terms are being prepared</h3><p class="muted">Please contact our team with questions about pricing, eligibility, cancellations and refunds.</p></div>
   </div></section>
